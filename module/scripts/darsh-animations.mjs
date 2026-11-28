@@ -1,3 +1,5 @@
+import { registerPaintedCoverage } from "./runtime/painted-coverage.mjs";
+import { areaKeys, registerAreaSettings } from "./runtime/area-settings.mjs";
 import { openAudioSources } from "./ui/audio-sources-window.mjs";
 import { registerAudioSettings } from "./runtime/audio-sources.mjs";
 import { psfxMacroIndex } from "./runtime/psfx-presets.mjs";
@@ -87,6 +89,8 @@ Hooks.once("init", () => {
   registerTraps();
   registerWalls();
   registerConsumables();
+  registerAreaSettings();
+  registerPaintedCoverage();
   registerAreas();
   registerCasting();
   registerAA({ strikesWouldPlay });
@@ -116,7 +120,8 @@ Hooks.once("setup", () => {
           hint: "DARSHANIM.Sources.Menu.Hint", button: "DARSHANIM.Sources.Menu.Label", open: openSources }] },
       { id: "sound", icon: "fa-solid fa-volume-high", label: "DARSHANIM.Audio.sound", keys: ["audioEnabled"],
         tools: [{ id: "audioSources", icon: "fa-solid fa-layer-group", name: "DARSHANIM.Audio.sources",
-          hint: "DARSHANIM.Audio.sourcesHint", button: "DARSHANIM.Audio.sources", open: openAudioSources }] }
+          hint: "DARSHANIM.Audio.sourcesHint", button: "DARSHANIM.Audio.sources", open: openAudioSources }] },
+      { id: "persistentAreas", icon: "fa-solid fa-draw-polygon", label: "DARSHANIM.Area.tab", keys: areaKeys }
     ]
   });
 });

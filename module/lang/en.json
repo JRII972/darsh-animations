@@ -1,4 +1,9 @@
 {
+  "DARSHANIM.Area.tab": "Persistent areas",
+  "DARSHANIM.Area.areaPainted": "Animate with Painted FX",
+  "DARSHANIM.Area.areaOpacity": "Effect opacity",
+  "DARSHANIM.Area.areaHighlight": "Show the region highlight after casting",
+  "DARSHANIM.Area.areaColor": "Highlight color (#RRGGBB, blank to inherit)",
   "DARSHANIM.Audio.sources": "FX sources",
   "DARSHANIM.Audio.sourcesHint": "Enable and reorder audio sources.",
   "DARSHANIM.Audio.general": "General",

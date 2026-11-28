@@ -1,4 +1,9 @@
 {
+  "DARSHANIM.Area.tab": "Aree persistenti",
+  "DARSHANIM.Area.areaPainted": "Anima con Painted FX",
+  "DARSHANIM.Area.areaOpacity": "Opacità dell’effetto",
+  "DARSHANIM.Area.areaHighlight": "Mostra l’evidenziazione dopo il lancio",
+  "DARSHANIM.Area.areaColor": "Colore dell’evidenziazione (#RRGGBB, vuoto per mantenere il colore)",
   "DARSHANIM.Audio.sources": "Fonti degli effetti",
   "DARSHANIM.Audio.sourcesHint": "Attiva e riordina le fonti audio.",
   "DARSHANIM.Audio.general": "Generale",

@@ -11,6 +11,7 @@
   "DARSHANIM.Settings.Renderer.Native": "Anel integrado (dispensa outros módulos)",
   "DARSHANIM.Settings.Renderer.None": "Nenhum",
   "DARSHANIM": {
+    "Area": {"tab":"Áreas persistentes","areaPainted":"Animar com Painted FX","areaOpacity":"Opacidade do efeito","areaHighlight":"Mostrar o destaque após o lançamento","areaColor":"Cor do destaque (#RRGGBB, vazio para manter a cor)"},
     "Audio": {"sources":"Fontes de FX","sourcesHint":"Ative e reordene as fontes de audio.","general":"Geral","sound":"Som","audioEnabled":"Ativar sons","audioOrder":"Prioridade das fontes de áudio","audio_blfx":"BLFX","audio_psfx":"PSFX","audio_das":"DAS Animations","audio_foundry":"Foundry","orderHint":"Informe a ordem das fontes, por exemplo blfx, psfx, das, foundry."},
     "Settings": {
       "Renderer": {
